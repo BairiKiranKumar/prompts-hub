@@ -1,8 +1,8 @@
-4 AI PROMPTS FOR YOUR JOB SEARCH
+4 CLAUDE PROMPTS FOR YOUR JOB SEARCH
 From @kiranbuildswithai
 
-They work in Claude, ChatGPT or any AI chat that can open your CV.
-Run them in order, in one chat, so the AI remembers your CV.
+Use them in Claude, at claude.ai or in the Claude app.
+Run them in order, in one chat, so Claude remembers your CV.
 Replace anything in [SQUARE BRACKETS] with your own details.
 
 
@@ -16,7 +16,7 @@ Act as a senior recruiter. Read my CV. List the top 20 job titles I'm most quali
 Put them in a table: job title, why I fit, keywords already in my CV, keywords I'm missing.
 Start with my strongest match. My location is [CITY OR REMOTE] and I have [NUMBER] years of experience.
 
-Tip: the keywords are the AI's best guess. Check them against real job posts.
+Tip: the keywords are Claude's best guess. Check them against real job posts.
 
 
 ------------------------------------------------------------
@@ -33,7 +33,7 @@ If a number or detail is missing, ask me. Do not make it up.
 Prompt 3: Find jobs that match
 ------------------------------------------------------------
 
-In Claude, connect Indeed once:
+Connect Indeed to Claude once:
 1. Open claude.ai or Claude Desktop.
 2. Open the Search & Tools menu and choose Add connectors.
 3. Pick Indeed and sign in with your Indeed account. The connector is in beta.
@@ -45,7 +45,7 @@ Use the Indeed connector to find 15 jobs that match these titles. Location: [CIT
 Open each job description before you score it. Give me a table: job title, company, location, match score out of 100, why I match, what I'm missing, job link.
 If you can't open a description, say so and leave out the score.
 
-In ChatGPT or another AI, find the jobs yourself and paste this:
+If you can't connect Indeed, find the jobs yourself and paste this into Claude:
 
 Here are job posts I like: [PASTE THE JOB DESCRIPTIONS]
 Score each one against my CV out of 100. Tell me why I match, what I'm missing, and which one to apply to first.

@@ -24,7 +24,7 @@ If you're the original creator of a prompt here and you'd like credit added or t
 | Folder | What's in it |
 | --- | --- |
 | [SEO 3 Prompts](<SEO 3 Prompts/README.md>) | Three prompts, run in order: keyword research, writing the article, and backlinks and outreach |
-| [Job Search 4 Prompts](<Job Search 4 Prompts/job-search-prompts.txt>) | Four prompts for Claude, ChatGPT or any AI: find your job titles, build a master CV, find matching jobs, and tailor each application |
+| [Job Search 4 Prompts](<Job Search 4 Prompts/job-search-prompts.txt>) | Four Claude prompts: find your job titles, build a master CV, find matching jobs, and tailor each application |
 
 More folders will be added as I find more prompts worth keeping.
 
