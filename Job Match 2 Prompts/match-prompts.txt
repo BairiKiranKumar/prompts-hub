@@ -1,0 +1,42 @@
+2 CLAUDE PROMPTS TO FIND BETTER JOB MATCHES
+
+Use them in Claude, at claude.ai or in the Claude app.
+Run them in order, in one chat, so Claude remembers what you told it.
+Tip: remove your home address, phone number and ID numbers from your resume before you upload it.
+Replace anything in [SQUARE BRACKETS] with your own details.
+
+
+------------------------------------------------------------
+Prompt 1: Find your job titles
+Attach your resume first.
+------------------------------------------------------------
+
+Which job titles best match my skills and experience?
+
+List the top 5, strongest first. For each one, quote the line in my resume that supports it.
+Only use what is in my resume.
+
+
+------------------------------------------------------------
+Prompt 2: Compare real jobs
+Copy 3 job descriptions from LinkedIn, Indeed or company career pages.
+------------------------------------------------------------
+
+Compare every job with my resume. Make a table with my strengths, missing requirements, and which job to prioritize.
+
+Use one row per job. Separate required items from nice-to-haves. Rank them 1, 2, 3 and give the reason in one line.
+If you add a match score, call it your estimate. If a job post doesn't say something, write "not stated".
+
+JOB A: [PASTE THE JOB DESCRIPTION]
+
+JOB B: [PASTE THE JOB DESCRIPTION]
+
+JOB C: [PASTE THE JOB DESCRIPTION]
+
+
+------------------------------------------------------------
+Good to know
+------------------------------------------------------------
+
+The ranking and any score are Claude's estimates. Recruiters decide in their own way.
+Check the table against the job posts, because Claude can miss a line.

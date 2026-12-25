@@ -1,0 +1,57 @@
+3 CLAUDE PROMPTS TO FIX YOUR RESUME
+
+Use them in Claude, at claude.ai or in the Claude app.
+Run them in order, in one chat, so Claude remembers your resume and your answers.
+Replace anything in [SQUARE BRACKETS] with your own details.
+
+Tip: remove your home address, phone number and ID numbers from the file before you upload it.
+
+
+------------------------------------------------------------
+Prompt 1: Review it like a recruiter
+Attach your resume first.
+------------------------------------------------------------
+
+Review my resume like a recruiter. Find weak bullet points, unclear achievements, and missing information.
+
+Show me a table: the bullet, what's wrong with it, and one question I should answer to fix it.
+Do not rewrite anything yet, and do not guess numbers.
+
+Then answer Claude's questions with your real numbers. This is the step that makes the rewrite good.
+
+
+------------------------------------------------------------
+Prompt 2: Compare it with the job
+Repeat prompts 2 and 3 for every job.
+------------------------------------------------------------
+
+Compare this job with my resume. Show me the relevant skills and the gaps.
+
+Give me two lists: skills the job wants that my resume already proves, and skills it wants that my resume doesn't show.
+For each gap, tell me if it looks required or nice to have.
+
+Job description: [PASTE THE JOB DESCRIPTION]
+
+
+------------------------------------------------------------
+Prompt 3: Rewrite it for the role
+------------------------------------------------------------
+
+Rewrite my resume for this role, using only my actual experience.
+
+No fake skills and no made-up achievements. If something is missing, ask me instead of filling it in.
+Then list every bullet you changed as before and after.
+
+
+------------------------------------------------------------
+Before you apply
+------------------------------------------------------------
+
+Read every line. Claude can still get a detail wrong, and you will be asked about it in the interview.
+A clearer resume helps people understand your work. It does not guarantee an interview.
+
+
+EXAMPLE (sample person, real Claude output)
+Before: Helped with weekly emails
+Answer given: I write and send them myself in Mailchimp, every week, to 12,000 customers.
+After: Write and send weekly emails in Mailchimp to 12,000 customers

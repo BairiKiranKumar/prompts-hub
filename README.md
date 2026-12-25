@@ -25,6 +25,9 @@ If you're the original creator of a prompt here and you'd like credit added or t
 | --- | --- |
 | [SEO 3 Prompts](<SEO 3 Prompts/README.md>) | Three prompts, run in order: keyword research, writing the article, and backlinks and outreach |
 | [Job Search 4 Prompts](<Job Search 4 Prompts/job-search-prompts.txt>) | Four Claude prompts: find your job titles, build a master CV, find matching jobs, and tailor each application |
+| [Resume 3 Prompts](<Resume 3 Prompts/resume-prompts.txt>) | Three Claude prompts, run in order: review your resume, compare it with a job, and rewrite it using only your real experience |
+| [Job Match 2 Prompts](<Job Match 2 Prompts/match-prompts.txt>) | Two Claude prompts: find the job titles that fit you, and compare three real job posts with your resume |
+| [Interview Practice 3 Prompts](<Interview Practice 3 Prompts/interview-prompts.txt>) | Three Claude prompts: practice one question at a time, get feedback on your answers, and prepare to talk about your projects |
 
 More folders will be added as I find more prompts worth keeping.
 

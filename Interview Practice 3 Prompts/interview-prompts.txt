@@ -1,0 +1,48 @@
+3 CLAUDE PROMPTS TO PRACTICE INTERVIEWS
+
+Use them in Claude, at claude.ai or in the Claude app.
+Run them in order, in one chat, so Claude remembers what you told it.
+Tip: remove your home address, phone number and ID numbers from your resume before you upload it.
+Replace anything in [SQUARE BRACKETS] with your own details.
+
+
+------------------------------------------------------------
+Prompt 1: Start the interview
+Attach your resume first.
+------------------------------------------------------------
+
+Act as the interviewer for this role. Ask me one question at a time.
+
+Base the questions on the job description and my resume. Wait for my answer before you ask the next one.
+Mix project questions and behavioral questions. Start with the first question now.
+
+Job description: [PASTE THE JOB DESCRIPTION]
+
+
+------------------------------------------------------------
+Prompt 2: Get feedback
+Paste this after you answer a question.
+------------------------------------------------------------
+
+Evaluate my answer. Tell me what's missing, and show me how to structure a stronger one.
+
+Use only facts from my resume or my answer. Where a detail is missing, leave a blank for me to fill in.
+Then wait. I will try the same question again.
+
+
+------------------------------------------------------------
+Prompt 3: Practice your projects
+------------------------------------------------------------
+
+Ask me about one project on my resume: [PROJECT NAME].
+
+Ask follow-up questions about what I did, why I did it, and what I would change. One question at a time.
+After 5 questions, tell me the two answers I should practice again and why.
+
+
+------------------------------------------------------------
+Good to know
+------------------------------------------------------------
+
+These are practice questions. Claude does not know what your interviewer will ask.
+Only use examples that really happened. Prompt 2 leaves blanks for you to fill in.
