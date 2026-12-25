@@ -1,5 +1,4 @@
 4 CLAUDE PROMPTS FOR YOUR JOB SEARCH
-From @kiranbuildswithai
 
 Use them in Claude, at claude.ai or in the Claude app.
 Run them in order, in one chat, so Claude remembers your CV.
