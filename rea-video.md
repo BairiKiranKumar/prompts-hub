@@ -38,7 +38,7 @@ Use this when you share a reference video and ask:
 - How does this magic trick / twist / highlight work?
 - Break down my competitor's video
 
-Reply in the user's language. For KiranBuildsWithAI, that is plain, beginner-friendly English. Explain technical terms simply. No em dashes in Threads/Reels copy.
+Reply in the user's language. Default to plain, beginner-friendly English. Explain technical terms simply. No em dashes in Threads/Reels copy.
 
 ---
 
@@ -289,7 +289,7 @@ Magic / highlights (only when asked, or for magic videos):
 
 ---
 
-## 8. Competitor scorecard (for KiranBuildsWithAI)
+## 8. Competitor scorecard
 
 Use this after the breakdown, to turn a competitor video into your version.
 
@@ -331,7 +331,7 @@ Break down a competitor:
 Break down this video using rea-video.md.
 Give me: 1-line verdict, hook, shot table, packaging, sound, and a remake plan.
 Keep the structure, do not copy their footage or script.
-My swap is: [your tool / product / topic]. My style is KiranBuildsWithAI, plain beginner English.
+My swap is: [your tool / product / topic]. My style is plain, beginner-friendly English.
 ```
 
 Make my version:
