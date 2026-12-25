@@ -1,0 +1,76 @@
+4 AI PROMPTS FOR YOUR JOB SEARCH
+From @kiranbuildswithai
+
+They work in Claude, ChatGPT or any AI chat that can open your CV.
+Run them in order, in one chat, so the AI remembers your CV.
+Replace anything in [SQUARE BRACKETS] with your own details.
+
+
+------------------------------------------------------------
+Prompt 1: Find your job titles and keywords
+Attach your CV first.
+------------------------------------------------------------
+
+Act as a senior recruiter. Read my CV. List the top 20 job titles I'm most qualified for, and the keywords recruiters look for in each.
+
+Put them in a table: job title, why I fit, keywords already in my CV, keywords I'm missing.
+Start with my strongest match. My location is [CITY OR REMOTE] and I have [NUMBER] years of experience.
+
+Tip: the keywords are the AI's best guess. Check them against real job posts.
+
+
+------------------------------------------------------------
+Prompt 2: Build your master CV
+------------------------------------------------------------
+
+Rewrite my CV into a master template I can tailor to any job. Only include facts from my CV.
+
+Mark the parts I should change for each job, like the summary, the top skills and the first bullet of each role.
+If a number or detail is missing, ask me. Do not make it up.
+
+
+------------------------------------------------------------
+Prompt 3: Find jobs that match
+------------------------------------------------------------
+
+In Claude, connect Indeed once:
+1. Open claude.ai or Claude Desktop.
+2. Open the Search & Tools menu and choose Add connectors.
+3. Pick Indeed and sign in with your Indeed account. The connector is in beta.
+
+Then paste this:
+
+Use the Indeed connector to find 15 jobs that match these titles. Location: [CITY OR REMOTE]. Job type: [FULL-TIME / CONTRACT / INTERNSHIP].
+
+Open each job description before you score it. Give me a table: job title, company, location, match score out of 100, why I match, what I'm missing, job link.
+If you can't open a description, say so and leave out the score.
+
+In ChatGPT or another AI, find the jobs yourself and paste this:
+
+Here are job posts I like: [PASTE THE JOB DESCRIPTIONS]
+Score each one against my CV out of 100. Tell me why I match, what I'm missing, and which one to apply to first.
+
+
+------------------------------------------------------------
+Prompt 4: Tailor your application
+Repeat this one for every job.
+------------------------------------------------------------
+
+Here is the job I want to apply for: [PASTE THE JOB DESCRIPTION]
+
+Tailor my CV to this job, write a cover letter under 200 words, and list everything you changed.
+Only include facts from my CV. If the job asks for something I don't have, tell me.
+
+Application questions, if there are any: [PASTE THE QUESTIONS]
+
+
+------------------------------------------------------------
+Before you click Submit
+------------------------------------------------------------
+
+Check every line of the CV and cover letter. You will be asked about it in the interview.
+
+Submit each application yourself. LinkedIn and Indeed don't allow unauthorized bots to do it for you, and your account can be restricted.
+
+
+Prompts 1 and 2 build on prompts shared by @manikk.ai on Instagram.
